@@ -4,7 +4,7 @@
 
 **Watch this video tutorial to see how to run FRQ on a sample shakespeare.txt with stop words. You can find the corresponding logic in code_for_reference.ipynb:**
 
-[https://usc.zoom.us/rec/share/h1A7JGWG80hz71V0atrLwmxKd78qFftyosNXCzIbFWkNi_ENZB_9NZNZ_RkB4MKM.nw8hVQmvodF8_hDI?startTime=1733344260000](https://usc.zoom.us/rec/share/h1A7JGWG80hz71V0atrLwmxKd78qFftyosNXCzIbFWkNi_ENZB_9NZNZ_RkB4MKM.nw8hVQmvodF8_hDI?startTime=1733344260000)
+[https://usc.zoom.us/rec/share/7iXaRsRQtMT8-cSOWNjy7dfKIiK3FU3A6gO2YkrabOBtLhGxe_NbdOOeKip61Fik.vqHHcHWcOePI5uBR?startTime=1777150425000](https://usc.zoom.us/rec/share/7iXaRsRQtMT8-cSOWNjy7dfKIiK3FU3A6gO2YkrabOBtLhGxe_NbdOOeKip61Fik.vqHHcHWcOePI5uBR?startTime=1777150425000)
 
 ## To Start:
 
@@ -27,7 +27,7 @@
         - Download the .csv file.
 6. Run Tests
     - Submit the downloaded file as <b>export.csv</b> into your repo, should be on the same level as <b>read_test.py</b>
-    - Run <b>read_test.py</b> to autograde your output. If it prints "TEST PASSED," you are good to go. We will compare this file against our original copy, and modifying this read_test.py file will result in ZERO.
+    - Run <b>read_test.py</b> to autograde your output. If it prints "TEST PASSED," you are good to go. We will compare this file against our original copy, and <u>any modification to read.py AND read_test.py will result in ZERO</u>.
     - Push your repo, make sure it contains export.csv and your completed ipynb notebook.
   
 # HAVE FUN!
