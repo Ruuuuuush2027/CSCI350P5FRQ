@@ -28,6 +28,6 @@
 6. Run Tests
     - Submit the downloaded file as <b>export.csv</b> into your repo, should be on the same level as <b>read_test.py</b>
     - Run <b>read_test.py</b> to autograde your output. If it prints "TEST PASSED," you are good to go. We will compare this file against our original copy, and <u>any modification to read.py AND read_test.py will result in ZERO</u>.
-    - Push your repo, make sure it contains export.csv and your completed ipynb notebook.
+    - Submit your entire P5FRQ folder (including updated ipynb and output csv) as a zip to BrightSpace
   
 # HAVE FUN!
